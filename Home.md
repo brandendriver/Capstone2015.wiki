@@ -1,7 +1,7 @@
 Capstone Project 2015: 3D Metal Printer
 
 
-Project Overview: The team will interface a CNC machine with a MIG welder to be able to weld, or print, in 3-space using metal.
+**Project Overview:** The team will interface a CNC machine with a MIG welder to be able to weld, or print, in 3-space using metal.
 
 
 [Bill of Materials]()
@@ -19,5 +19,5 @@ Project Overview: The team will interface a CNC machine with a MIG welder to be 
 
 [Test Plan]()
 
-**Current Task**
+
 
