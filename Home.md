@@ -7,7 +7,7 @@ Project Overview: The team will interface a CNC machine with a MIG welder to be 
 
 [Bill of Materials](https://docs.google.com/a/pdx.edu/spreadsheets/d/1FjN5Ax4tl5aZ5QXo4TveqsclwS8cvicLiHtV17EEgAg/edit#gid=0)
 
-[Weekly Progress Reports](https://github.com/dfrister/Practicum2014/wiki/weekly-progress-reports-by-week)
+[Weekly Progress Reports](https://github.com/brandendriver/Capstone2015/wiki/Weekly-Progress-Reports)
 
 
 
