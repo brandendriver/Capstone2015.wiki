@@ -1,4 +1,4 @@
-Week ending Jan 24, 2015
+Select a date to see the corresponding Weekly Progress Reports for all group members:
 * [January 23](https://github.com/brandendriver/Capstone2015/tree/master/Documentation/Weekly%20Progress%20Reports/01-Jan%2023)
 * [January 30](https://github.com/brandendriver/Capstone2015/tree/master/Documentation/Weekly%20Progress%20Reports/02-Jan%2030)
 * [February 6](https://github.com/brandendriver/Capstone2015/tree/master/Documentation/Weekly%20Progress%20Reports/03-Feb%206)
