@@ -1,1 +1,0 @@
-![Block Diagram 1](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/block_diagram_1.jpg)
