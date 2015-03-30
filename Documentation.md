@@ -1,5 +1,4 @@
-[Block Diagram 1](https://github.com/brandendriver/Capstone2015/wiki/block1)
+[LinuxCNC Manuals](https://github.com/brandendriver/Capstone2015/tree/master/Documentation/LinuxCNC)
 
-[Block Diagram 2](https://github.com/brandendriver/Capstone2015/wiki/block2diagram)
+[Sensorray 826 Manual](https://github.com/brandendriver/Capstone2015/tree/master/Documentation/Controller/Sensorray%20826)
 
-[LinuxCNC](https://github.com/brandendriver/Capstone2015/tree/master/Documentation/LinuxCNC)
