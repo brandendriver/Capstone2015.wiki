@@ -1,3 +1,15 @@
-Welcome to the Capstone2015 wiki!
 
-This Capstone project is the development of a 3D Metal printer using a Low Cost MIG Welder.
+**Project Overview:** The team will interface a CNC machine with a MIG welder to create a 3D printer.
+
+[Weekly Progress Reports](https://github.com/brandendriver/Capstone2015/wiki/Weekly-Progress-Reports)
+
+[Project Proposal]()
+
+[Requirements Specification]()
+
+[Project Schedule]()
+
+
+[Test Plan]()
+
+[Bill of Materials]()
