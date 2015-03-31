@@ -3,10 +3,8 @@
 
 [Weekly Progress Reports](https://github.com/brandendriver/Capstone2015/wiki/Weekly-Progress-Reports)
 
-[Project Proposal](https://github.com/brandendriver/Capstone2015/wiki/Project-Proposal)
-
-[Requirements Specification]()
+[Project Proposal and Requirements](https://github.com/brandendriver/Capstone2015/wiki/Project-Proposal)
 
 [Project Schedule]()
 
-[Test Plan]()
+[Testing and Test Plans]()
