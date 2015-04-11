@@ -6,3 +6,6 @@ Next, we fitted the welder to the machine, and placed a metal base plate to weld
 
 After this, we connected the relay switch circuit in parallel with the manual welder switch, using G-Code to activate the switch.
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/weld%203.JPG)
+
+Video of current setup and functionality
+![](https://www.youtube.com/watch?v=Ypetogtn1Iw)
