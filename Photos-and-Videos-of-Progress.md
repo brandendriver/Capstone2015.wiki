@@ -8,4 +8,4 @@ After this, we connected the relay switch circuit in parallel with the manual we
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/weld%203.JPG)
 
 Video of current setup and functionality
-[linkname](https://www.youtube.com/watch?v=Ypetogtn1Iw)
+[Demo](https://www.youtube.com/watch?v=Ypetogtn1Iw)
