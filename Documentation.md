@@ -7,3 +7,5 @@
 [S5 Optical Encoder Datasheet](https://github.com/brandendriver/Capstone2015/raw/master/Documentation/Datasheets%20and%20Manuals/S5_datasheet.pdf)
 
 [5056 Stepper Motor Manual](https://github.com/brandendriver/Capstone2015/raw/master/Documentation/Datasheets%20and%20Manuals/Motor%20Controller%205056%20English%20Manual.pdf)
+
+![](https://github.com/brandendriver/Capstone2015/blob/master/Schematics/Relay%20Driver/Schematic%20Image.png?raw=true)
