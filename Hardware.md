@@ -7,7 +7,7 @@ Although the computer running the CNC and the computer with the control hardware
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Schematics/Relay%20Driver/Schematic%20Image.png)
 
 
-The Sensorray 826 I/O card has three 50 pin connectors and a single 26 pin connector. To allow easy access to these pins, a breakout board with screw terminals has been made so that wires can easily be disconnected and switched. [Here](https://github.com/brandendriver/Capstone2015/blob/master/Schematics/50_pin_breakout/Sensoray_Breakout.sch) is the link to the 50 pin board and [here](https://github.com/brandendriver/Capstone2015/blob/master/Schematics/26_pin_breakout/Sensoray_Breakout_26.sch) is the 26 pin board.
+The Sensorray 826 I/O card has three 50 pin connectors and a single 26 pin connector. To allow easy access to these pins, breakout boards with screw terminals have been made so that wires can easily be disconnected and switched to allow interconnection between devices. [Here](https://github.com/brandendriver/Capstone2015/blob/master/Schematics/50_pin_breakout/Sensoray_Breakout.sch) is the link to the 50 pin board and [here](https://github.com/brandendriver/Capstone2015/blob/master/Schematics/26_pin_breakout/Sensoray_Breakout_26.sch) is a link to the 26 pin board.
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Schematics/26_pin_breakout/Board%20Image.png)
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Schematics/50_pin_breakout/Board%20Image.png)
 
