@@ -6,5 +6,6 @@ Our software will have a GUI in which the user can see real-time graphed data co
 
 # Control Software Description
 
+The control program used was written in C and the platform used was Microsoft Visual Studio. To create a  For all the various programs and projects developed so far, visit [this page](https://github.com/brandendriver/Capstone2015/tree/master/Software/Code%20Projects/Projects). 
 
 
