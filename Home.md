@@ -7,6 +7,6 @@
 
 [Project Schedule]()
 
-[Testing and Test Plans](https://github.com/brandendriver/Capstone2015/wiki/Test-Plans)
+[Testing and Test Plans](https://github.com/brandendriver/Capstone2015/wiki/Testing-and-Test-Plans)
 
 [Project Report Download](https://github.com/brandendriver/Capstone2015/raw/master/Documentation/Progress%20Report/3D%20Metal%20Printing%20Report%20V9.pdf) 
