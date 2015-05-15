@@ -1,10 +1,16 @@
 
 [**Home**] (https://github.com/brandendriver/Capstone2015/wiki)
 
-[**Software**]
+[**Project Proposal**](https://github.com/brandendriver/Capstone2015/wiki/Project-Proposal)
 
-[**Hardware**]
+[**Schedule**]()
 
-[**Report**]
+[**Hardware**]()
 
-[**Home**]
+[**Software**]()
+
+[**Testing**](https://github.com/brandendriver/Capstone2015/wiki/Test-Plans)
+
+[**Photos and Videos**]()
+
+[**Bill of Materials**]()
