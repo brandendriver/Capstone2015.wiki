@@ -9,7 +9,7 @@
 
 [**Software**]()
 
-[**Testing**](https://github.com/brandendriver/Capstone2015/wiki/Test-Plans)
+[**Testing**](https://github.com/brandendriver/Capstone2015/wiki/Testing-and-Test-Plans)
 
 [**Photos and Videos**]()
 
