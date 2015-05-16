@@ -3,8 +3,6 @@
 
 [**Project Proposal**](https://github.com/brandendriver/Capstone2015/wiki/Project-Proposal)
 
-[**Weekly Progress Reports**](https://github.com/brandendriver/Capstone2015/wiki/Weekly-Progress-Reports)
-
 [**Hardware**](https://github.com/brandendriver/Capstone2015/wiki/Hardware)
 
 [**Software**](https://github.com/brandendriver/Capstone2015/wiki/Software)
@@ -20,4 +18,6 @@
 [**Bill of Materials**](https://github.com/brandendriver/Capstone2015/wiki/Bill-of-Materials)
 
 [**Schedule**](https://github.com/brandendriver/Capstone2015/wiki/Schedule)
+
+[**Weekly Progress Reports**](https://github.com/brandendriver/Capstone2015/wiki/Weekly-Progress-Reports)
 
