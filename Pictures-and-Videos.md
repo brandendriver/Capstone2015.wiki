@@ -4,11 +4,13 @@ Several videos were taken throughout the process of this project. Here is the fi
 
 
 ## Pictures
-
+Weld in Process
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/23.png?raw=true)
 
+Welder setup
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/IMG_20150410_163433.jpg?raw=true)
 
+Welder setup
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/IMG_20150410_163441.jpg?raw=true)
 
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/IMG_20150410_163554.jpg?raw=true)
