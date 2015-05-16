@@ -14,6 +14,7 @@ The Sensorray 826 I/O card has three 50 pin connectors and a single 26 pin conne
 
 ## CNC Control
 The CNC is a stand alone machine, completely separate from the welder or our control computer. All controls for the CNC are done in LinuxCNC. Although the CNC has an analog control mechanism to control the speed of the machine, the initial value of the CNC speed is set in G-code within LinuxCNC. Our controller only interfaces with the analog speed control to effectively shut down the CNC during a normal run procedure to ensure a quality weld. This is the only way in which our hardware controls the CNC. However, our control program does depend on the CNC for various digital and analog values, mainly G0 and G1.
+![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/IMG_20150410_163626.jpg?raw=true)
 
 
 ## Relay Control
