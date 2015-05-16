@@ -1,4 +1,4 @@
-# Welder Control:
+## Welder Control:
 To control the welder, a central control module will be used. A Sensoray 826 PCI Express I/O Card will be used to control the settings of the welder, which will be determined by the state of the weld. 
 
 The welder being used allows for two user controls: the current of the weld and the speed of the wire feed The current can be set at 7? discrete values and will be manually controlled by the user. The wire speed control, however, has been connected to a stepper motor which will be controlled through a motor driver module that will interact with the control program and adjust according to the quality of the weld. The Sensoray board controls the motor driver using a sequence of rising and falling edges.
