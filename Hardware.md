@@ -11,3 +11,10 @@ The Sensorray 826 I/O card has three 50 pin connectors and a single 26 pin conne
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Schematics/26_pin_breakout/Board%20Image.png)
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Schematics/50_pin_breakout/Board%20Image.png)
 
+
+## CNC Control
+The CNC is a stand alone machine, completely separate from the welder or our control computer. All controls for the CNC are done in LinuxCNC. Although the CNC has an analog control mechanism to control the speed of the machine, the initial value of the CNC speed is set in G-code within LinuxCNC. Our controller only interfaces with the analog speed control to effectively shut down the CNC during a normal run procedure to ensure a quality weld. This is the only way in which our hardware controls the CNC. However, our control program does depend on the CNC for various digital and analog values, mainly G0 and G1.
+
+
+## Relay Control
+To interface the welder with the CNC, we used a relay tied to G0 and G1 on one side, and to the welder engage mechanism on the other. Our control board monitors the value for G0 and G1. Depending on their states, the control program will respond accordingly. When G0 is high and G1 is low, the CNC is moving at a rapid pace between deposition points. As soon as G0 goes low and G1 goes high, the controller stops the movement of the CNC and goes through a state-check, ensuring that everything is set up properly. A clear description of this function can be found in our [Control Program Flowchart](https://github.com/brandendriver/Capstone2015/raw/master/Software/Flow%20Charts/3D%20Metal%20Printer%20Control%20Program_V1.3.pdf).
