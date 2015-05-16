@@ -19,15 +19,19 @@ Initial G0/G1 light setup
 Initial G0/G1 light setup during weld
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/IMG_20150410_163658.jpg?raw=true)
 
-Screen shot of LinuxCNC
+Screenshot of LinuxCNC
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/IMG_20150410_163626.jpg?raw=true)
 
+Test welds
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/IMG_20150501_191013.jpg?raw=true)
 
+26-pin breakout board
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/Sensoray%2026-pin%20breakout.jpg?raw=true)
 
+50-pin breakout board
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/Sensoray%2050-pin%20breakout.jpg?raw=true)
 
+Finished breakout boards (26- and 50-pin)
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/Sensoray%20completed%20breakouts.jpg?raw=true)
 
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/block_diagram_1.jpg?raw=true)
