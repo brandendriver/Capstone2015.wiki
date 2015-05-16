@@ -13,8 +13,10 @@ Welder setup
 Welder setup
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/IMG_20150410_163441.jpg?raw=true)
 
+Initial G0/G1 light setup
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/IMG_20150410_163554.jpg?raw=true)
 
+Initial G0/G1 light setup during weld
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/IMG_20150410_163658.jpg?raw=true)
 
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/IMG_20150410_163626.jpg?raw=true)
