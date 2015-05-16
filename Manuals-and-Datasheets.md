@@ -1,4 +1,4 @@
-[LinuxCNC Manuals](https://github.com/brandendriver/Capstone2015/tree/master/Documentation/LinuxCNC)
+[LinuxCNC Manual](https://github.com/brandendriver/Capstone2015/tree/master/Documentation/LinuxCNC)
 
 [Sensorray 826 Manual](https://github.com/brandendriver/Capstone2015/raw/master/Documentation/Datasheets%20and%20Manuals/826%20Manual.pdf)
 
