@@ -13,6 +13,8 @@
 
 [**Photos and Videos**](https://github.com/brandendriver/Capstone2015/wiki/Pictures-and-Videos)
 
+[**Manuals and Datasheets**](https://github.com/brandendriver/Capstone2015/wiki/Manuals-and-Datasheets)
+
 [**Bill of Materials**](https://github.com/brandendriver/Capstone2015/wiki/Bill-of-Materials)
 
 [**Schedule**](https://github.com/brandendriver/Capstone2015/wiki/Schedule)
