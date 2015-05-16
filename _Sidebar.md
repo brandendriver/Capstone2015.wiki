@@ -1,5 +1,5 @@
 
-[**Home**] (https://github.com/brandendriver/Capstone2015/wiki/3D-Metal-Printer)
+[**Home**] (https://github.com/brandendriver/Capstone2015/wiki)
 
 [**Project Proposal**](https://github.com/brandendriver/Capstone2015/wiki/Project-Proposal)
 
