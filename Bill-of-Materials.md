@@ -1,1 +1,3 @@
+The Bill of Materials for this project isn't as exact as we would like it to be. This is due to the fact that the entire CNC machine was built in 2006 and exact costs for all the components of the CNC were not available to us. For these values, estimates were given by the industry sponsor who built the machine. All other values are accurate.
+
 Bill of Materials [download](https://github.com/brandendriver/Capstone2015/raw/master/Documentation/BOMs/BOM_V1.0.xlsx)
