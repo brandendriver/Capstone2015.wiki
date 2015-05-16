@@ -3,7 +3,7 @@
 
 [**Project Proposal**](https://github.com/brandendriver/Capstone2015/wiki/Project-Proposal)
 
-[**Schedule**]()
+[**Schedule**](https://github.com/brandendriver/Capstone2015/wiki/Schedule)
 
 [**Hardware**]()
 
