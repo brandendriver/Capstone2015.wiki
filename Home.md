@@ -6,6 +6,6 @@ Similar to plastic 3D printers of years past, metal 3D printers are currently ve
 The purpose of our project is to create a cheaper 3D metal printer following the design of plastic 3D printers. We will combine a CNC machine with a MIG (metal inert gas) welder and use the welder to deposit wire. Building upon previous layers of deposition, we will be able to print 3D metal objects. The final products the printer will be producing will be internal components of industrial water pumps. Because of their use, all parts will be precision honed, so highly accurate prints are not a concern for this project. 
 
 
-
+![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/23.png?raw=true)
 
 To navigate this site, please use the sidebar to the right. For a download of our final report, click [here](https://github.com/brandendriver/Capstone2015/raw/master/Documentation/Progress%20Report/3D%20Metal%20Printing%20Report%20V9.pdf).
