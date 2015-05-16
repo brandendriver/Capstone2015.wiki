@@ -6,12 +6,13 @@ The purpose of our project is to create a cheaper 3D metal printer following the
 
 
 
-[Weekly Progress Reports](https://github.com/brandendriver/Capstone2015/wiki/Weekly-Progress-Reports)
+Navigation can most easily be accomplished by the side bar, but for your convenience here are a few of the more useful pages of this wiki:
+*[Weekly Progress Reports](https://github.com/brandendriver/Capstone2015/wiki/Weekly-Progress-Reports)
 
-[Project Proposal and Requirements](https://github.com/brandendriver/Capstone2015/wiki/Project-Proposal)
+*[Project Proposal and Requirements](https://github.com/brandendriver/Capstone2015/wiki/Project-Proposal)
 
-[Project Schedule]()
+*[Project Schedule]()
 
-[Testing and Test Plans](https://github.com/brandendriver/Capstone2015/wiki/Testing-and-Test-Plans)
+*[Testing and Test Plans](https://github.com/brandendriver/Capstone2015/wiki/Testing-and-Test-Plans)
 
-[Project Report Download](https://github.com/brandendriver/Capstone2015/raw/master/Documentation/Progress%20Report/3D%20Metal%20Printing%20Report%20V9.pdf) 
+*[Project Report Download](https://github.com/brandendriver/Capstone2015/raw/master/Documentation/Progress%20Report/3D%20Metal%20Printing%20Report%20V9.pdf) 
