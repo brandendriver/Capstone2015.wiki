@@ -19,6 +19,7 @@ Initial G0/G1 light setup
 Initial G0/G1 light setup during weld
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/IMG_20150410_163658.jpg?raw=true)
 
+Screen shot of LinuxCNC
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/IMG_20150410_163626.jpg?raw=true)
 
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/IMG_20150501_191013.jpg?raw=true)
