@@ -34,8 +34,10 @@ Test welds
 Finished breakout boards (26- and 50-pin)
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/Sensoray%20completed%20breakouts.jpg?raw=true)
 
+Early block diagram
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/block_diagram_1.jpg?raw=true)
 
+Early block diagram
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/block_diagram_2.jpg?raw=true)
 
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/smiley.JPG?raw=true)
