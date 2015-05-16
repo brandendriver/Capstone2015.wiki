@@ -1,3 +1,10 @@
+## Videos
+
+Several videos were taken throughout the process of this project. Here is the first [video](https://www.youtube.com/watch?v=Ypetogtn1Iw) explaining the complete project.
+
+
+## Pictures
+
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/23.png?raw=true)
 
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/IMG_20150410_163433.jpg?raw=true)
@@ -31,4 +38,7 @@
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/weld.JPG?raw=true)
 
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/weld1.JPG?raw=true)
+
+
+
 
