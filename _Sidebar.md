@@ -5,7 +5,7 @@
 
 [**Schedule**](https://github.com/brandendriver/Capstone2015/wiki/Schedule)
 
-[**Hardware**]()
+[**Hardware**](https://github.com/brandendriver/Capstone2015/wiki/Hardware)
 
 [**Software**]()
 
