@@ -1,1 +1,1 @@
-[Download BOM](https://github.com/brandendriver/Capstone2015/raw/master/Documentation/BOMs/BOM_V1.0.xlsx)
+Bill of Materials [download](https://github.com/brandendriver/Capstone2015/raw/master/Documentation/BOMs/BOM_V1.0.xlsx)
