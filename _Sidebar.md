@@ -1,9 +1,9 @@
 
 [**Home**] (https://github.com/brandendriver/Capstone2015/wiki)
 
-[**Weekly Progress Reports**](https://github.com/brandendriver/Capstone2015/wiki/Weekly-Progress-Reports)
-
 [**Project Proposal**](https://github.com/brandendriver/Capstone2015/wiki/Project-Proposal)
+
+[**Weekly Progress Reports**](https://github.com/brandendriver/Capstone2015/wiki/Weekly-Progress-Reports)
 
 [**Hardware**](https://github.com/brandendriver/Capstone2015/wiki/Hardware)
 
