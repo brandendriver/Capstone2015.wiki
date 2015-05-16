@@ -13,10 +13,10 @@ Requirements:
 *	Must measure weld current
 *	Must use both previous parameters to estimate current quality of weld
 *	Must use “G code” as inputs
-*	And must control when material is being deposited
-*	Must have user interface
+*	Must control when material is being deposited
 *	Should allow for welder thermal shutdown
 *	May show amount of wire left on spool
+*       May have user interface
 
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Documentation/Proposal/L0%20BD.png)
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Documentation/Proposal/L1%20BD.png)
