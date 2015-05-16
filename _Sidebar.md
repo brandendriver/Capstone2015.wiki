@@ -14,3 +14,5 @@
 [**Photos and Videos**](https://github.com/brandendriver/Capstone2015/wiki/Pictures-and-Videos)
 
 [**Bill of Materials**](https://github.com/brandendriver/Capstone2015/wiki/Bill-of-Materials)
+
+[**Weekly Progress Reports**](https://github.com/brandendriver/Capstone2015/wiki/Weekly-Progress-Reports)
