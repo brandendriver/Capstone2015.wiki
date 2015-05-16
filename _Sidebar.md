@@ -9,7 +9,7 @@
 
 [**Software**](https://github.com/brandendriver/Capstone2015/wiki/Software)
 
-    [Flowcharts](https://github.com/brandendriver/Capstone2015/wiki/Flowcharts)
+[Flowcharts](https://github.com/brandendriver/Capstone2015/wiki/Flowcharts)
 
 [**Testing**](https://github.com/brandendriver/Capstone2015/wiki/Testing-and-Test-Plans)
 
