@@ -13,4 +13,4 @@
 
 [**Photos and Videos**](https://github.com/brandendriver/Capstone2015/wiki/Pictures-and-Videos)
 
-[**Bill of Materials Download**](https://github.com/brandendriver/Capstone2015/raw/master/Documentation/BOMs/BOM_V1.0.xlsx)
+[**Bill of Materials**](https://github.com/brandendriver/Capstone2015/wiki/Bill-of-Materials)
