@@ -11,6 +11,6 @@
 
 [**Testing**](https://github.com/brandendriver/Capstone2015/wiki/Testing-and-Test-Plans)
 
-[**Photos and Videos**]()
+[**Photos and Videos**](https://github.com/brandendriver/Capstone2015/wiki/Pictures-and-Videos)
 
 [**Bill of Materials**]()
