@@ -3,7 +3,7 @@
 Several videos were taken throughout the process of this project. Here is the first [video](https://www.youtube.com/watch?v=Ypetogtn1Iw) explaining the complete project.
 
 
-## Pictures
+## Photos
 
 Welder setup
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/IMG_20150410_163441.jpg?raw=true)
