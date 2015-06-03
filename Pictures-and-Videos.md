@@ -18,7 +18,7 @@ In creating our control program, we needed to determine the parameters of an ide
 
 
 ## X-Axis and Y-Axis Testing
-To ensure that the CNC had been interfaced with the welder correctly, we ran a simply test checking the x- and y-axes. Below are images of a simple program we ran that draws a face.
+To ensure that the CNC had been interfaced with the welder correctly, we ran a simple test checking the x- and y-axes. Below are images of a simple program we ran that draws a face.
 
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/smiley.JPG?raw=true)
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0346.JPG?raw=true)
@@ -84,9 +84,11 @@ Below are pictures of the entire system, comprised of the CNC and welder (inside
 
 
 ## Breakout Boards
-26-pin breakout board
+The Sensoray 826 control board interfaces with other components through ribbon cable connections. To facilitate all the connections we were going to need to make, we created several breakout boards. Below are images of these boards.
+
+26-pin breakout board (Used for connecting to the counters)
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/Sensoray%2026-pin%20breakout.jpg?raw=true)
-50-pin breakout board
+50-pin breakout board (Used for connecting to the analog and digital I/O's)
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/Sensoray%2050-pin%20breakout.jpg?raw=true)
 
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/Sensoray%20completed%20breakouts.jpg?raw=true)
