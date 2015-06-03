@@ -1,6 +1,10 @@
 ## Videos
 Several videos were taken throughout the process of this project. Here is the first [video](https://www.youtube.com/watch?v=Ypetogtn1Iw) explaining the complete project.
 
+## Pictures
+Due to the high quantity and large size of the pictures, please click on one of the following links for a description and corresponding pictures.
+
+(https://github.com/brandendriver/Capstone2015/wiki/Quality-of-Weld-Testing)[tests]
 
 
 ## Quality of Weld Testing
