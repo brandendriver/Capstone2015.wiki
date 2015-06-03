@@ -1,4 +1,4 @@
-## Z-Axis Testing (Depositing Walls)
+
 Because the aim of this project is to print in 3D, we needed to see how well the system could accomplish that. Below are pictures of some of our z-axis testing. Here, we simply built walls to check the parameters needed to be able to deposit one layer of metal on top of another. 
 
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0330.JPG?raw=true)
