@@ -1,4 +1,4 @@
-## X-Axis and Y-Axis Testing
+
 To ensure that the CNC had been interfaced with the welder correctly, we ran a simple test checking the x- and y-axes. Below are images of a simple program we ran that draws a face.
 
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/smiley.JPG?raw=true)
