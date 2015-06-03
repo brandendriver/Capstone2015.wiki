@@ -4,6 +4,8 @@ Several videos were taken throughout the process of this project. Here is the fi
 
 
 ## Quality of Weld Testing
+In creating our control program, we needed to determine the parameters of an ideal weld. To determine these parameters, we ran a series of tests. At the beginning of each test, we decided on a set current value and changed the CNC speed and wire speed settings while printing a matrix of one inch lines. We could then visually inspect each matrix of prints to determine which settings allowed for the most ideal weld. These settings were then implemented into the main control program. Below are pictures of some of the tests.
+
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0329.JPG?raw=true)
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0331.JPG?raw=true)
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0332.JPG?raw=true)
@@ -15,7 +17,26 @@ Several videos were taken throughout the process of this project. Here is the fi
 
 
 
+## X-Axis and Y-Axis Testing
+To ensure that the CNC had been interfaced with the welder correctly, we ran a simply test checking the x- and y-axes. Below are images of a simple program we ran that draws a face.
+
+![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/smiley.JPG?raw=true)
+![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0346.JPG?raw=true)
+![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0347.JPG?raw=true)
+![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0348.JPG?raw=true)
+![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0349.JPG?raw=true)
+![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0350.JPG?raw=true)
+![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0351.JPG?raw=true)
+![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/welded_smiley.JPG?raw=true)
+![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/weld.JPG?raw=true)
+![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/weld1.JPG?raw=true)
+![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/weld2.JPG?raw=true)
+![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/weld3.JPG?raw=true)
+
+
 ## Z-Axis Testing (Depositing Walls)
+Because the aim of this project is to print in 3D, we needed to see how well the system could accomplish that. Below are pictures of some of our z-axis testing. Here, we simply built walls to check the parameters needed to be able to deposit one layer of metal on top of another. 
+
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0330.JPG?raw=true)
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0335.JPG?raw=true)
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0336.JPG?raw=true)
@@ -37,23 +58,9 @@ Several videos were taken throughout the process of this project. Here is the fi
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0363.JPG?raw=true)
 
 
-## X-Axis and Y-Axis Testing
-![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/smiley.JPG?raw=true)
-![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0346.JPG?raw=true)
-![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0347.JPG?raw=true)
-![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0348.JPG?raw=true)
-![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0349.JPG?raw=true)
-![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0350.JPG?raw=true)
-![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0351.JPG?raw=true)
-![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/welded_smiley.JPG?raw=true)
-![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/weld.JPG?raw=true)
-![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/weld1.JPG?raw=true)
-![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/weld2.JPG?raw=true)
-![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/weld3.JPG?raw=true)
-
-
 
 ## The System
+Below are pictures of the entire system, comprised of the CNC and welder (inside the metal box), the CNC computer, the control computer, and other necessary components and connections.
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0364.JPG?raw=true)
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0365.JPG?raw=true)
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/DSC_0366.JPG?raw=true)
