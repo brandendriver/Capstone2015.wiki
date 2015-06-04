@@ -5,7 +5,7 @@ Flowcharts were used throughout this project for development of the final contro
 
 * [Flowchart](https://github.com/brandendriver/Capstone2015/raw/master/Software/Flow%20Charts/WireFeedAndDropletSpacingTest_REV2.pdf) for wire speed testing.
 
-*[Flowchart](https://github.com/brandendriver/Capstone2015/raw/master/Software/Flow%20Charts/Set%20Wire%20Speed.pdf) to set wire speed.
+* [Flowchart](https://github.com/brandendriver/Capstone2015/raw/master/Software/Flow%20Charts/Set%20Wire%20Speed.pdf) to set wire speed.
 
 * [Flowchart](https://github.com/brandendriver/Capstone2015/raw/master/Software/Flow%20Charts/Droplet%20Spacing.pdf) for droplet spacing.
 
