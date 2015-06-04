@@ -1,4 +1,4 @@
-For descriptions of the various hardware components, select one of the following links:
+For descriptions of the various hardware components, select one of the following:
 
 * [Welder Control](https://github.com/brandendriver/Capstone2015/wiki/Welder-Control)
 
