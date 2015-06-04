@@ -2,6 +2,8 @@ For descriptions of the various hardware components, select one of the following
 
 * [Welder Control](https://github.com/brandendriver/Capstone2015/wiki/Welder-Control)
 
+* [Current Sensor](https://github.com/brandendriver/Capstone2015/wiki/Current-Sensor)
+
 * [Breakout Boards](https://github.com/brandendriver/Capstone2015/wiki/Breakout-Boards)
 
 * [CNC Control](https://github.com/brandendriver/Capstone2015/wiki/CNC-Control)
