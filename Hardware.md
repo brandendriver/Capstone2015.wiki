@@ -1,21 +1,18 @@
-## Welder Control:
-To control the welder, a central control module will be used. A Sensoray 826 PCI Express I/O Card will be used to control the settings of the welder, which will be determined by the state of the weld. 
+For descriptions of the various hardware components, select one of the following links:
 
-The welder being used allows for two user controls: the current of the weld and the speed of the wire feed The current can be set at 7? discrete values and will be manually controlled by the user. The wire speed control, however, has been connected to a stepper motor which will be controlled through a motor driver module that will interact with the control program and adjust according to the quality of the weld. The Sensoray board controls the motor driver using a sequence of rising and falling edges.
+* [Welder Control](https://github.com/brandendriver/Capstone2015/wiki/Welder-Control)
 
-Although the computer running the CNC and the computer with the control hardware and software are completely different machines, they are connected through several IO ports. The CNC machine uses G-code to route the path of the deposition, to determine the speed of the movement, as well as a myriad of other controls. Two of these G-code commands (G0 and G1) are connected to the control board. In G-code, G0 is a movement command which tells the CNC machine that no deposition is taking place, which allows the machine to move more quickly. When the G1 command takes over, the CNC slows down so as to make a more solid and consistent deposition. We created a brief [G-code description](https://github.com/brandendriver/Capstone2015/raw/master/Documentation/Datasheets%20and%20Manuals/Gcode%20Description.pdf) as a reference to how G-code works. The CNC sends both the G0 and G1 codes to the control board, which is connected to a relay switch which activates the wire feed on the welder. The [Eagle layout](https://github.com/brandendriver/Capstone2015/blob/master/Schematics/Relay%20Driver/Relay%20Driver.sch) of the board is on our repository. The schematic of the relay board can be seen below.
-![](https://github.com/brandendriver/Capstone2015/blob/master/Schematics/Relay%20Driver/Relay%20Schem%20Image.PNG?raw=true)
+* [Breakout Boards](https://github.com/brandendriver/Capstone2015/wiki/Breakout-Boards)
 
+* [CNC Control](https://github.com/brandendriver/Capstone2015/wiki/CNC-Control)
 
-The Sensorray 826 I/O card has three 50 pin connectors and a single 26 pin connector. To allow easy access to these pins, breakout boards with screw terminals have been made so that wires can easily be disconnected and switched to allow interconnection between devices. Both [50-pin breakout board](https://github.com/brandendriver/Capstone2015/blob/master/Schematics/50_pin_breakout/Sensoray_Breakout.sch) and [26-pin breakout boards](https://github.com/brandendriver/Capstone2015/blob/master/Schematics/26_pin_breakout/Sensoray_Breakout_26.sch) were created for this project.
-![](https://github.com/brandendriver/Capstone2015/blob/master/Schematics/26_pin_breakout/Board%20Image.png)
-![](https://github.com/brandendriver/Capstone2015/blob/master/Schematics/50_pin_breakout/Board%20Image.png)
+* [Temperature Sensor](https://github.com/brandendriver/Capstone2015/wiki/Temperature-Sensor)
 
+* [Incremental Encoder](https://github.com/brandendriver/Capstone2015/wiki/Incremental-Encoder)
 
-## CNC Control
-The CNC is a stand alone machine, completely separate from the welder or our control computer. All controls for the CNC are done in LinuxCNC. Although the CNC has an analog control mechanism to control the speed of the machine, the initial value of the CNC speed is set in G-code within LinuxCNC. Our controller only interfaces with the analog speed control to effectively shut down the CNC during a normal run procedure to ensure a quality weld. This is the only way in which our hardware controls the CNC. However, our control program does depend on the CNC for various digital and analog values, mainly G0 and G1.
-![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/IMG_20150410_163626.jpg?raw=true)
+* [Relay and Indication Module](https://github.com/brandendriver/Capstone2015/wiki/Relay-and-Indication-Module)
 
+* [Stepper Motor Controller](https://github.com/brandendriver/Capstone2015/wiki/Stepper-Motor-Controller)
 
-## Relay Control
-To interface the welder with the CNC, we used a relay tied to G0 and G1 on one side, and to the welder engage mechanism on the other. Our control board monitors the value for G0 and G1. Depending on their states, the control program will respond accordingly. When G0 is high and G1 is low, the CNC is moving at a rapid pace between deposition points. As soon as G0 goes low and G1 goes high, the controller stops the movement of the CNC and goes through a state-check, ensuring that everything is set up properly. A clear description of this function can be found in our [Control Program Flowchart](https://github.com/brandendriver/Capstone2015/raw/master/Software/Flow%20Charts/3D%20Metal%20Printer%20Control%20Program_V1.3.pdf).
+* [PWM Controller](https://github.com/brandendriver/Capstone2015/wiki/PWM-Controller)
+
