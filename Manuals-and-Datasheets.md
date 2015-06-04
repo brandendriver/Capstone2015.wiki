@@ -16,6 +16,6 @@
 
 * Current Sensor [Datasheet](https://github.com/brandendriver/Capstone2015/raw/master/Documentation/Datasheets%20and%20Manuals/c20058.pdf)
 
-*Temperature Sensor [Datasheet](https://github.com/brandendriver/Capstone2015/raw/master/Documentation/Datasheets%20and%20Manuals/man--thermoMETER-CTL--en.pdf)
+* Temperature Sensor [Datasheet](https://github.com/brandendriver/Capstone2015/raw/master/Documentation/Datasheets%20and%20Manuals/man--thermoMETER-CTL--en.pdf)
 
 * PWM (Voltage to Frequency Converter) Module [Datasheet](https://github.com/brandendriver/Capstone2015/raw/master/Documentation/Datasheets%20and%20Manuals/thcadman.pdf)
