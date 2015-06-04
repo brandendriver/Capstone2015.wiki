@@ -8,4 +8,4 @@ The purpose of our project is to create a cheaper 3D metal printer following the
 
 ![](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/23.png?raw=true)
 
-To navigate this site, please use the sidebar to the right. For a download of our final report, click [here](https://github.com/brandendriver/Capstone2015/raw/master/Documentation/Progress%20Report/3D%20Metal%20Printing%20Report%20V9.pdf).
+To navigate this site, please use the sidebar to the right. For a download of our final report, click [here](https://github.com/brandendriver/Capstone2015/raw/master/Documentation/Progress%20Report/3D%20Metal%20Printing%20Report%20V15.pdf).
