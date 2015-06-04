@@ -18,5 +18,4 @@ Requirements:
 *	May show amount of wire left on spool
 *       May have user interface
 
-![]()
-![]()
+![](https://github.com/brandendriver/Capstone2015/blob/master/Documentation/Poster/Poster%20Block%20Diagram_V2.0%20-%20New%20Page%20(1).png?raw=true)
