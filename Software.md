@@ -7,7 +7,7 @@ Once we got each function working by itself, we then brought them all together i
 
 ## GUI Description
 
-Originally, one of our goals was to have a GUI with a live feed of the status of the weld. A good amount of work was put into this, but as the end of the project neared, we turned our focus to control program itself. It was decided as a group that the program controlling the process was far more important that a GUI to display what the control program was doing. A GUI now falls under that category of possible work to be done in the future. Following is an example of what our GUI layout would have looked like.
+Originally, one of our goals was to have a GUI with a live feed of the status of the weld. A good amount of work was put into this, but as the end of the project neared, we turned our focus to control program itself. It was decided as a group that the program controlling the process was far more important than a GUI to display what the control program was doing. A GUI now falls under that category of possible work to be done in the future. Following is an example of what our GUI layout would have looked like.
 
 ![GUI Layout example](https://github.com/brandendriver/Capstone2015/blob/master/Pictures/GUI_Layout.png)
 
